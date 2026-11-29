@@ -2,23 +2,43 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>Animation Page</title>
+<title>AnimationPage</title>
 <style>
 	@font-face{
 		font-family: Spectral;
 		src:url("Spectral-Regular.ttf");
 	}@font-face{
 		font-family: NotoSerif;
-		src:url("NotoSerif_Condensed-Regular.ttf");
+		src:url("Lemon Slice.ttf");
 	}#page {
 		width: 928px;
-		height: 1224px;
+		height: 1335px;
 		background: white;
 		margin: 0 auto;
 		boarder: 1px solid darkgrey;
 		box-shadow: 2px 3px 6px darkgrey;
 	} #banner{
 		width: 100%;
+	}  ul {
+		width: 800px;
+		height: 50px;
+		// background: lightblue;
+		margin: 36px auto;
+		display: grid;
+		grid-template: auto / repeat(4,auto);
+	} li {
+		list-style: none;
+		font: 12pt/3em Helvetica, Arial, sans-serif;
+		text-align: center;
+		background: lightblue;
+		border-radius: 12px;
+		margin: 3px;
+	} a {
+		text-decoration: none;
+		color: black;
+	} a li:hover {
+		background: lightgreen;
+		transition: background 1s;
 	}h1{
 		text-align: center;
 		font: 25pt/1.4em NotoSerif;
@@ -62,10 +82,15 @@
 <body>
 	<div id="page">
 		<img id="banner" src="hello banner  offical.jpg">
-	<h1>Animation</h1>
+			<ul>
+			<li>Home</li>
+			<a href="#"><li>Link 1</li></a>
+			<a href="#"><li>Link 2</li></a>
+			<a href="#"><li>Link 3</li></a>
+		</ul>
+		<h1>Animation</h1>
 	<button onClick="document.getElementById('star').style.animationPlayState='running';">Go!</button>
 		<img id="star" src="SKYkid.png"> <br/>
-		
 		<br/>
 		<p> Animation, as it's defined, is the medium of moving images into a state of living images. There are several types of animation. Ranging from traditional hand drawn cell animation and its digital counter parts, to motion graphics, animation can be as complex or as simple as needed to fulfill its purpose. Complex animation like cartoons can tell a story and entertain the viewer, while simplistic animations can be used to enhance the viewer's experience or catch their attention.</p>
 		<br/>
@@ -73,6 +98,7 @@
 		<br/>
 	<button onClick="document.getElementById('star2').style.animationPlayState='running';">Go!</button>
 	<img id="star2" src="SKYkid.png">
+
 	</div>
 	
 </body>
